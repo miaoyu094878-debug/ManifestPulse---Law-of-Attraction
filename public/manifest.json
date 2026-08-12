@@ -1,0 +1,34 @@
+{
+  "name": "ManifestPulse · 显化神殿与369共振仪",
+  "short_name": "ManifestPulse",
+  "description": "量子显化神殿，包含369法则、55x5契约、愿景板与AI显化导师，离线可用的高频神殿",
+  "start_url": "/",
+  "id": "/",
+  "display": "standalone",
+  "background_color": "#FAF6F0",
+  "theme_color": "#3B4D3F",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "512x512 192x192 144x144 96x96",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ],
+  "categories": ["lifestyle", "utilities"],
+  "shortcuts": [
+    {
+      "name": "369法则",
+      "short_name": "369",
+      "description": "快捷开启369共振练习",
+      "url": "/?tab=369"
+    },
+    {
+      "name": "社媒灵感",
+      "short_name": "灵感剪藏",
+      "description": "快捷录入社媒高频金句",
+      "url": "/?tab=clips"
+    }
+  ]
+}

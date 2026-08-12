@@ -1,0 +1,723 @@
+export const translations = {
+  en: {
+    // Brand & Header
+    brandName: "ManifestPulse",
+    brandSubtitle: "369 Quantum Manifestation Sanctuary",
+    brandTagline: "Law of Attraction & Subconscious Alignment",
+    coherenceStreak: "Coherence Streak",
+    daysStreak: "days aligned",
+    solfeggioAudio: "Solfeggio Frequencies",
+    playing: "Playing",
+    backupRestore: "Backup & Sync",
+    langToggle: "EN / 中文",
+
+    // Navigation
+    nav: {
+      dashboard: "Sanctuary",
+      "369": "3-6-9 Method",
+      "55x5": "55×5 Contract",
+      vision: "Vision Board",
+      clips: "Social Clipper",
+      "ai-mentor": "AI Mentor",
+      oracle: "Daily Oracle",
+      journal: "Gratitude & Sync",
+      breathing: "Breathwork",
+    },
+
+    // Dashboard
+    dashboard: {
+      alignmentBadge: "Cosmic Alignment Index: 98.6% · Pure State of Allowing",
+      heroHeadline: "Feeling is the secret. What you seek is actively seeking you.",
+      heroSubtitle:
+        "“Matter is energy condensed to a slower vibration. When you dwell in the feeling of the wish fulfilled with joyful gratitude, physical reality naturally reorganizes to match.”",
+      quick369Btn: "Begin Today's 3-6-9 Session",
+      quickAudioBtn: "Play 528Hz Miracle Wave",
+      progress369Title: "3-6-9 Resonance",
+      progress369Subtitle: "Today completed",
+      times: "times",
+      morning: "Morning",
+      afternoon: "Afternoon",
+      night: "Night",
+      contract55Title: "55×5 Subconscious Contract",
+      contract55Subtitle: "5 Consecutive Days × 55 High-Frequency Repetitions",
+      inProgress: "Contract Active",
+      dayProgress: "Day",
+      oracleTitle: "Daily Manifestation Oracle",
+      oracleSubtitle: "Intuitive Cosmic Guidance & Frequency Anchor",
+      visionSectionTitle: "Vision Board · Visual Reality Anchor",
+      visionSectionSubtitle: "Calibrating the Brain's Reticular Activating System (RAS)",
+      exploreVision: "Enter Cinema Mode",
+      solfeggioSectionTitle: "Solfeggio Soundwaves",
+      solfeggioSectionSubtitle: "Pure Sine Waves + Theta Binaural Waves",
+      openAudioConsole: "Open Audio Console →",
+      breathingRoom: "4-7-8 Breathwork Sanctuary",
+      aiBannerTitle: "AI Manifestation Mentor & Scripting Engine",
+      aiBannerDesc:
+        "Instantly refine raw thoughts born from anxiety or scarcity into present-tense, high-vibration affirmations and vivid sensory future journals.",
+      aiBannerBtn: "Consult AI Mentor Now",
+      no369Set: "Click to set your first 3-6-9 manifestation intention",
+      no55Set: "Sign a 55×5 subconscious reprogramming contract",
+    },
+
+    // 3-6-9 Method
+    method369: {
+      badge: "Nikola Tesla 3-6-9 Cosmic Blueprint",
+      title: "3-6-9 Intention Resonance Station",
+      subtitle:
+        "“If you only knew the magnificence of the 3, 6, and 9, then you would have a key to the universe.” Write 3 times in the morning to implant the seed, 6 times in the afternoon to amplify magnetic focus, and 9 times before sleep to anchor into the subconscious theta state.",
+      newIntentionBtn: "New 369 Intention",
+      aiRefineBtn: "AI Intention Refiner",
+      activeIntention: "Active Intention",
+      targetDays: "Target Duration",
+      days: "Days",
+      daysCompleted: "Days completed",
+      todayProgress: "Today's Resonance Progress",
+      morningStep: "Morning · 3 Times (Implant Intention)",
+      morningDesc: "Just after waking up, when subconscious filters are softest. Enter gratitude.",
+      afternoonStep: "Afternoon · 6 Times (Amplify Energy)",
+      afternoonDesc: "Midday alignment. Anchor emotional certainty into your heart center.",
+      nightStep: "Night · 9 Times (Theta Subconscious Lock)",
+      nightDesc: "Right before sleep. Let the wish fulfilled sink into dreamtime gestation.",
+      writePlaceholder: "Write your affirmation with deep feeling...",
+      autoFillPrompt: "Quick Fill Line",
+      markDone: "Complete Session",
+      completedBadge: "Today's 3-6-9 Completed",
+      historyCalendar: "Calendar Log",
+      deleteConfirm: "Are you sure you want to archive this 369 intention?",
+      congratsCelebration: "3-6-9 Session Completed! The Universe has received your frequency.",
+      allSet: "All 18 repetitions completed today!",
+      modalTitle: "Create New 3-6-9 Intention",
+      modalSubtitle: "Formulate in present-tense with deep emotional certainty",
+      intentionTitleLabel: "Desire / Goal Summary",
+      intentionTitlePlaceholder: "e.g. Dream Career Opportunity & Financial Abundance",
+      affirmationLabel: "Present-Tense Affirmation (The exact sentence to write)",
+      affirmationPlaceholder:
+        "e.g. I am deeply grateful now that money flows to me easily from multiple continuous channels, filling my life with peace and freedom.",
+      categoryLabel: "Life Category",
+      durationLabel: "Target Duration",
+      createBtn: "Activate 369 Resonance",
+      cancelBtn: "Cancel",
+    },
+
+    // 55x5 Method
+    method55x5: {
+      badge: "55×5 Subconscious Quantum Reprogramming",
+      title: "55×5 Manifestation Contract",
+      subtitle:
+        "Write your single most desired affirmation 55 times each day for 5 consecutive days without interruption. This intense kinetic-mental loop bypasses conscious skepticism and re-wires core neural pathways.",
+      newContractBtn: "Sign New 55×5 Contract",
+      dayTab: "Day",
+      progressText: "Repetitions completed today",
+      linesWritten: "lines",
+      sealBadge: "Signed & Sealed with the Cosmos",
+      dailyReflectionLabel: "Daily Emotional Reflection & Bodily Sensations",
+      reflectionPlaceholder:
+        "Note how your heart and body felt during today's 55 repetitions (e.g. warm tingling in chest, profound inner peace, letting go of worry)...",
+      saveReflectionBtn: "Save Day",
+      congratulationsContract:
+        "Congratulations! 5-Day 55×5 Reprogramming Contract fully fulfilled! Relax and let the Universe deliver.",
+      batchFillBtn: "Write Next Line with Intention",
+      modalTitle: "Initiate 55×5 Quantum Contract",
+      modalDesc:
+        "Choose ONE clear, emotionally charged affirmation. Once initiated, commit to 5 consecutive days of sacred writing.",
+      affirmationLabel: "Sacred Affirmation (55 times/day)",
+      affirmationPlaceholder:
+        "e.g. I am divinely worthy of infinite prosperity and love, and I joyfully welcome miracles into my reality now.",
+      startContractBtn: "Sign Cosmic Contract",
+    },
+
+    // Vision Board
+    vision: {
+      badge: "Reticular Activating System (RAS) Visualizer",
+      title: "Vision Board Cinema",
+      subtitle:
+        "The subconscious mind thinks in sensory imagery and emotional resonance. Anchor high-definition visual representations of your dream life to imprint your desired timeline into reality.",
+      addVisionBtn: "Add Vision Card",
+      enterCinemaBtn: "Enter Vision Cinema Mode",
+      exitCinemaBtn: "Exit Cinema",
+      filterAll: "All Categories",
+      filterNurturing: "Nurturing (Gestation)",
+      filterAligned: "Aligned (Coherence)",
+      filterManifested: "Manifested (Miracle!)",
+      statusNurturing: "Nurturing",
+      statusAligned: "Aligned",
+      statusManifested: "Manifested!",
+      targetDate: "Target Timeline",
+      feelings: "Core Emotional Resonance",
+      addFeelingPlaceholder: "+ Add feeling (press Enter)",
+      modalTitle: "Add New Vision Card",
+      modalPresetPrompt: "Select from Curated High-Vibe Presets",
+      cardTitleLabel: "Vision Title",
+      cardTitlePlaceholder: "e.g. Sunlit Beachfront Creative Villa",
+      imageUrlLabel: "Image URL (Unsplash or direct image link)",
+      affirmationLabel: "Visual Affirmation",
+      affirmationPlaceholder: "e.g. I wake up each morning surrounded by ocean breezes, inspired and fulfilled.",
+      saveVisionBtn: "Anchor to Vision Board",
+      deleteConfirm: "Are you sure you want to remove this vision card?",
+      markManifestedSuccess: "Miracle Logged! Moved to Manifested Hall of Fame.",
+    },
+
+    // AI Manifest Mentor
+    aiMentor: {
+      badge: "Quantum Mind & Subconscious Alignment Engine",
+      title: "AI Manifestation Mentor & Scripting Master",
+      subtitle:
+        "Equipped with the principles of Neville Goddard (Feeling is the Secret), Abraham Hicks (Vortex Alignment), and Quantum Consciousness. Refine anxious thoughts into unwavering present-tense certainty.",
+      tabRefine: "Intention Purifier",
+      tabScript: "Sensory Scripting",
+      tabReframe: "Limiting Belief Reframe",
+      
+      // Refine
+      refinePromptTitle: "Purify Raw Desire into High-Vibration Affirmations",
+      refinePromptDesc:
+        "Enter what you want in your own raw words. The AI Mentor will remove subtle 'lack, craving, or begging' vibrations and transmute it into commanding present-tense gratitude statements.",
+      rawInputLabel: "Your Raw Desire or Goal",
+      rawInputPlaceholder:
+        "e.g. I want to earn $15,000 every month so I don't have to stress about bills and can live comfortably with total freedom...",
+      refineBtn: "Transmute Intention Frequency",
+      refiningLoading: "Purifying consciousness & aligning quantum frequency...",
+      refineResultsTitle: "Transmuted High-Frequency Affirmations",
+      frequencyAnalysisTitle: "Subconscious Alignment & Emotional Guidance",
+      applyTo369Btn: "Send to 3-6-9 Method",
+      copyBtn: "Copy Affirmation",
+      copied: "Copied!",
+
+      // Scripting
+      scriptPromptTitle: "Future Sensory Scripting (The Movie of Your Life)",
+      scriptPromptDesc:
+        "Scripting is writing a diary entry from a future date as if your dream has already happened. Detail the sights, sounds, smells, and emotional relief to convince your subconscious it is done.",
+      dreamTopicLabel: "Dream Life Scenario",
+      dreamTopicPlaceholder: "e.g. Opening my dream design studio in London with thriving global clients and peaceful work-life balance",
+      timeframeLabel: "Future Perspective Point",
+      timeframe1Year: "One year from today",
+      timeframe6Months: "6 months from today",
+      timeframe3Years: "3 years from today",
+      generateScriptBtn: "Generate Immersive Future Journal",
+      generatingScript: "Channeling your future self's timeline...",
+      sensoryAnchorsTitle: "Five-Sense Emotional Anchors",
+      visualAnchor: "Visual Scene",
+      auditoryAnchor: "Auditory Ambience",
+      tactileAnchor: "Bodily & Tactile Sensation",
+      emotionAnchor: "Dominant Feeling Tone",
+
+      // Reframe
+      reframePromptTitle: "Dissolve Limiting Beliefs with Universal Truth",
+      reframePromptDesc:
+        "Identify the subconscious doubt telling you 'I'm not good enough' or 'It's too late for me'. Transmute it with unbreakable truth.",
+      limitingLabel: "The Limiting Thought / Inner Critic Voice",
+      limitingPlaceholder: "e.g. I feel I don't have enough connections or experience to build a multi-million business...",
+      reframeBtn: "Reconstruct Quantum Belief",
+      reframeLoading: "Deconstructing mental illusion...",
+      empoweringTruthTitle: "Your Empowering Sovereign Truth",
+      insightsTitle: "Quantum Cognitive Insight",
+    },
+
+    // Daily Oracle
+    oracle: {
+      badge: "Cosmic Synchronicity & Intuitive Tarot Deck",
+      title: "Daily Manifestation Oracle Cards",
+      subtitle:
+        "Connect with your higher self. Draw a daily sacred card for intuitive clarity, subconscious reflection, and a focused frequency anchor for your day.",
+      drawTab: "Daily Card Draw",
+      deckTab: "Sacred 12-Card Deck",
+      drawBtn: "Draw Today's Oracle Card",
+      shuffling: "Aligning with quantum synchronicities...",
+      askQuestionTitle: "Deep Oracle Reading with Cosmic Messenger",
+      askQuestionDesc: "Ask any question regarding your current life situation, blockages, or desires for deeper clarity.",
+      questionPlaceholder: "e.g. What energy do I need to embody to attract my ideal business partnership this month?",
+      askBtn: "Receive Deep Oracle Insight",
+      oracleReadingLoading: "Consulting cosmic archetypes...",
+      oracleInsightTitle: "Higher Self Reading & Energy Diagnosis",
+      actionGuidanceTitle: "Today's Frequency Micro-Action",
+      copyAffirmation: "Copy Card Affirmation",
+      apply369: "Transfer to 3-6-9 Method",
+      cardTheme: "Cosmic Theme",
+      cardKeyword: "Core Essence",
+      recommendedFreq: "Recommended Frequency",
+    },
+
+    // Gratitude & Synchronicity
+    journal: {
+      badge: "Vibration Multiplier & Manifestation Archive",
+      title: "Gratitude, Angel Numbers & Miracles Log",
+      subtitle:
+        "Gratitude is the emotional signature that an event has already taken place. Documenting daily gratitude, synchronicities (Angel numbers like 111, 888), and realized dreams multiplies your magnetic pull exponentially.",
+      tabGratitude: "Daily 3 Gratitudes",
+      tabSynchronicity: "Angel Numbers & Synchronicities",
+      tabHallOfFame: "Manifestation Hall of Fame",
+
+      // Gratitude
+      todayGratitudeTitle: "Today's Sacred 3 Gratitudes",
+      gratitudeDesc: "Write 3 things you are deeply thankful for today. Feel the warmth expand in your chest.",
+      gratitude1: "1. What brought joy or comfort to your day?",
+      gratitude2: "2. What bodily or mental blessing are you grateful for?",
+      gratitude3: "3. What unexpected grace or cosmic support did you receive?",
+      vibrationScoreLabel: "Today's Heart Coherence & Feeling Vibration (1-10)",
+      saveGratitudeBtn: "Seal Today's Gratitude",
+      gratitudeHistoryTitle: "Gratitude Archive",
+
+      // Synchronicity
+      syncTitle: "Angel Numbers & Synchronicity Tracker",
+      syncSubtitle: "Repeated numbers (11:11, 777, 888) and bizarre coincidences are signs that you are in total alignment.",
+      logSyncBtn: "Log New Synchronicity",
+      angelNumberLabel: "Angel Number / Sign",
+      syncEventTitleLabel: "What happened?",
+      syncEventPlaceholder: "e.g. Saw 888 on a license plate right before receiving an unexpected tax refund check",
+      syncDescLabel: "Detailed Observation & Gut Feeling",
+      syncDescPlaceholder: "Describe how this timing felt and what you were thinking about...",
+      saveSyncBtn: "Log Synchronicity",
+
+      // Hall of Fame
+      hallTitle: "Manifested Miracles Hall of Fame",
+      hallSubtitle: "Celebrate the dreams that have already crossed the threshold into physical reality! Permanent proof of your co-creative power.",
+      logMiracleBtn: "Log Realized Manifestation",
+      miracleTitleLabel: "Manifestation Title",
+      miracleTitlePlaceholder: "e.g. Signed Dream Apartment with Panoramic Views under Budget",
+      originalDateLabel: "Initial Desire Date",
+      manifestedDateLabel: "Date Manifested in Reality",
+      miracleStoryLabel: "The Unfolding Story (How it materialized)",
+      miracleStoryPlaceholder: "Detail how the timing unfolded effortlessly once you detached and trusted...",
+      gratitudeMessageLabel: "Gratitude Message to the Universe",
+      gratitudeMessagePlaceholder: "Thank you Universe for this blessing and countless more to come!",
+      saveMiracleBtn: "Add to Hall of Fame",
+    },
+
+    // Breathing Tuner
+    breathing: {
+      badge: "Heart-Brain Coherence Breathwork",
+      title: "Resonance Breathwork Tuner",
+      subtitle:
+        "Breath is the direct physical bridge between conscious intention and the autonomic subconscious. Specific rhythmic pacing instantly calms brainwaves into the high-manifestation Alpha/Theta band.",
+      pattern478: "4-7-8 Deep Relaxation (Relaxation & Hypnogogic State)",
+      patternBox: "4-4-4-4 Box Breathing (Equilibrium & Laser Focus)",
+      patternTheta: "5-2-5 Theta Resonance (Pineal & Heart Expansion)",
+      inhale: "Inhale · Drawing in infinite cosmic light & vitality",
+      holdIn: "Hold · Letting pure energy saturate every cell",
+      exhale: "Exhale · Releasing all tension, doubt & scarcity",
+      holdOut: "Stillness · Resting in pure serene quantum space",
+      inhaleShort: "INHALE",
+      holdInShort: "HOLD",
+      exhaleShort: "EXHALE",
+      holdOutShort: "STILL",
+      startBtn: "Start Resonance Breathing",
+      pauseBtn: "Pause Session",
+      resetBtn: "Reset",
+      cyclesCompleted: "Completed Breathing Cycles",
+    },
+
+    // Solfeggio Audio Player
+    audio: {
+      title: "Solfeggio Resonance Sanctuary",
+      subtitle: "Pure Sine Wave Synthesis + Theta Binaural Waves + Ambient Soundscapes",
+      selectHz: "Select Sacred Frequency",
+      binauralLabel: "Theta Binaural Beat (Brainwave Entrainment)",
+      ambientLabel: "Layer Ambient Soundscape",
+      ambientNone: "None",
+      ambientCosmic: "Cosmic Harmony",
+      ambientRain: "Gentle Rain",
+      ambientOcean: "Ocean Waves",
+      ambientBowl: "Tibetan Singing Bowl",
+      toneVolume: "Frequency Tone Volume",
+      ambientVolume: "Ambient Nature Volume",
+      stopAll: "Stop All Audio",
+      playingNow: "Currently Harmonizing",
+    },
+
+    // Backup Modal
+    backup: {
+      modalTitle: "Manifestation Data Backup & Device Sync",
+      modalDesc:
+        "Your 3-6-9 intentions, 55×5 contracts, vision board, daily gratitudes, and oracle history are safely encrypted in your browser's local storage. You can export a JSON backup anytime or transfer your timeline between devices.",
+      exportBtn: "Export Complete Backup (.json)",
+      importBtn: "Import / Restore Data File",
+      importSuccess: "Manifestation archives restored successfully! Refreshing...",
+      importError: "Invalid file format. Import failed.",
+    },
+
+    // Mobile App Specific
+    mobile: {
+      hubTitle: "Explore Sanctuary & Tools",
+      hubSubtitle: "Select a manifestation practice, frequency, or mentor",
+      moreTab: "Explore",
+      home: "Sanctuary",
+      todayRoutine: "Today's Sacred Flow",
+      routineProgress: "Daily alignment practices",
+      quickActions: "Quick Actions",
+      modeDesktop: "Desktop Web View",
+      modeMobile: "Mobile App View",
+      modeAuto: "Auto Device Responsive",
+      viewMode: "Display Mode",
+      backToSanctuary: "Back to Sanctuary",
+      nowPlaying: "Harmonizing",
+      tapToExpandAudio: "Tap for Audio Console",
+      streakBadge: "Day Streak",
+      toolsTitle: "Sacred Toolset",
+      quickStart: "Quick Start",
+    },
+
+    // Footer
+    footer: {
+      title: "ManifestPulse · 369 Quantum Manifestation Sanctuary",
+      tagline:
+        "Built on the Law of Attraction, Neville Goddard's 'Feeling is the Secret', Nikola Tesla 3-6-9 harmonics, and Solfeggio sacred resonance.",
+    },
+  },
+
+  zh: {
+    // Brand & Header
+    brandName: "ManifestPulse",
+    brandSubtitle: "369 意识同频显化场",
+    brandTagline: "吸引力法则与潜意识显化工作台",
+    coherenceStreak: "同频能量连续记录",
+    daysStreak: "天同频",
+    solfeggioAudio: "索尔费吉欧声波",
+    playing: "播放中",
+    backupRestore: "数据备份与同步",
+    langToggle: "EN / 中文",
+
+    // Navigation
+    nav: {
+      dashboard: "显化总览",
+      "369": "369共振仪",
+      "55x5": "55×5契约",
+      vision: "梦想愿景板",
+      clips: "社媒灵感收藏",
+      "ai-mentor": "AI提纯导师",
+      oracle: "每日神谕",
+      journal: "感恩与奇迹",
+      breathing: "调频呼吸",
+    },
+
+    // Dashboard
+    dashboard: {
+      alignmentBadge: "今日能量同频指数：98.6% · 意识通透平稳",
+      heroHeadline: "感觉即秘密，你所渴望的正全速奔向你",
+      heroSubtitle:
+        "“物质不过是凝固的能量。当你持续保持愿望已达成的感恩与喜悦，物理现实便会自然靠拢。”",
+      quick369Btn: "开始今日 369 意图共振",
+      quickAudioBtn: "开启 528Hz 索尔费吉欧声波",
+      progress369Title: "369 意图共振",
+      progress369Subtitle: "今日完成",
+      times: "遍",
+      morning: "早晨",
+      afternoon: "午间",
+      night: "睡前",
+      contract55Title: "55×5 宇宙契约",
+      contract55Subtitle: "连续 5 天 × 每天 55 遍高频书写",
+      inProgress: "契约进行中",
+      dayProgress: "第",
+      oracleTitle: "今日显化神谕",
+      oracleSubtitle: "宇宙直觉指引与能量锚点",
+      visionSectionTitle: "梦想愿景板 · 高维意象",
+      visionSectionSubtitle: "视觉化锚定大脑网状激活系统 (RAS)",
+      exploreVision: "沉浸视界",
+      solfeggioSectionTitle: "索尔费吉欧声波",
+      solfeggioSectionSubtitle: "纯正正弦波 + 希塔双耳节拍",
+      openAudioConsole: "打开声波控制台 →",
+      breathingRoom: "4-7-8 调频呼吸室",
+      aiBannerTitle: "AI 显化导师与剧本重构师",
+      aiBannerDesc:
+        "将你头脑中带有匮乏感或焦虑的原始愿望，一键提纯为顶频现在进行时的肯定句，并生成沉浸式感恩剧本。",
+      aiBannerBtn: "立即咨询 AI 导师",
+      no369Set: "点击立即设定您的第一个 369 显化意图",
+      no55Set: "签署一份 55×5 强力潜意识重塑契约",
+    },
+
+    // 3-6-9 Method
+    method369: {
+      badge: "尼古拉·特斯拉 3-6-9 宇宙能量法则",
+      title: "3-6-9 意图共振仪",
+      subtitle:
+        "“如果你了解 3、6、9 的美妙，你就拥有了通向宇宙的钥匙。” 早晨写 3 遍种下意念，午间写 6 遍放大磁场，睡前写 9 遍锁入潜意识 θ 脑电波状态。",
+      newIntentionBtn: "新增 369 意图",
+      aiRefineBtn: "AI 意图频率提纯",
+      activeIntention: "当前共振意图",
+      targetDays: "目标周期",
+      days: "天",
+      daysCompleted: "已完成天数",
+      todayProgress: "今日书写共振进度",
+      morningStep: "早晨 · 3 遍（播种意图）",
+      morningDesc: "刚醒来潜意识大门敞开之时，以充满感激的心情写下 3 遍",
+      afternoonStep: "午间 · 6 遍（能量充盈）",
+      afternoonDesc: "在一天节奏中最充实的时刻，强化心念与情绪确认",
+      nightStep: "睡前 · 9 遍（锁定潜意识）",
+      nightDesc: "睡前 Theta 脑电波状态，将愿景沉入潜意识梦境孕育",
+      writePlaceholder: "用心感受，写下你的高频肯定句...",
+      autoFillPrompt: "一键填入本行",
+      markDone: "标记完成本阶段",
+      completedBadge: "今日 369 已圆满完成",
+      historyCalendar: "显化打卡日历",
+      deleteConfirm: "确定要归档/删除此 369 显化意图吗？",
+      congratsCelebration: "太棒了！今日 369 意图共振已圆满完成，宇宙已接收你的高频信号！",
+      allSet: "今日 18 遍已全部完成！",
+      modalTitle: "开启新的 369 显化意图",
+      modalSubtitle: "请以“现在进行时”或“已经拥有”的笃定感激语态设定",
+      intentionTitleLabel: "意图主题 / 愿望概述",
+      intentionTitlePlaceholder: "例如：月被动收入突破 10 万元",
+      affirmationLabel: "高频肯定句（每日书写的核心句子）",
+      affirmationPlaceholder: "例如：我由衷感激我现在已经拥有源源不断的被动收入，生活充满丰盛与自由。",
+      categoryLabel: "显化领域",
+      durationLabel: "目标坚持天数",
+      createBtn: "启动 369 共振",
+      cancelBtn: "取消",
+    },
+
+    // 55x5 Method
+    method55x5: {
+      badge: "55×5 潜意识深层量子重塑法",
+      title: "55×5 宇宙显化契约",
+      subtitle:
+        "连续 5 天，每天专注书写 55 遍同一句高频肯定句。通过高强度的身心合一书写，穿透显意识的所有怀疑与限制，在潜意识底层建立坚不可摧的全新信念神经通路。",
+      newContractBtn: "签署新契约",
+      dayTab: "第",
+      progressText: "今日已完成",
+      linesWritten: "遍",
+      sealBadge: "已盖下宇宙显化神圣印章",
+      dailyReflectionLabel: "今日书写体感与情绪印记（Reflection）",
+      reflectionPlaceholder:
+        "记录今天在书写 55 遍过程中心理状态的变化（如：心口发热、突然释怀、放下焦虑、升起笃定的喜悦感）...",
+      saveReflectionBtn: "保存今日体感",
+      congratulationsContract:
+        "恭喜！5 天 55×5 契约已圆满达成！现在请彻底放下执念，全然信任宇宙的安排。",
+      batchFillBtn: "带着虔诚意念写下一行",
+      modalTitle: "开启 55×5 宇宙契约",
+      modalDesc: "请选择一个对你至关重要的核心愿景，一旦签署，请承诺连续 5 天不间断完成。",
+      affirmationLabel: "契约肯定句（每天书写 55 遍）",
+      affirmationPlaceholder: "例如：我由衷感激我现在已经彻底实现了财务自如与身心自由。",
+      startContractBtn: "签署并开启契约",
+    },
+
+    // Vision Board
+    vision: {
+      badge: "大脑网状激活系统 (RAS) 视觉发生器",
+      title: "梦想愿景板 · 沉浸影院",
+      subtitle:
+        "潜意识以图像和感觉为语言。将高维愿景视觉化、场景化，让大脑随时处于‘愿望已达成’的高频同频状态，激活宇宙吸引力磁场。",
+      addVisionBtn: "添加愿景卡片",
+      enterCinemaBtn: "开启沉浸影院模式",
+      exitCinemaBtn: "退出影院",
+      filterAll: "全部分类",
+      filterNurturing: "孕育中 (Nurturing)",
+      filterAligned: "同频中 (Aligned)",
+      filterManifested: "已显化 (Manifested!)",
+      statusNurturing: "孕育中",
+      statusAligned: "同频中",
+      statusManifested: "已显化!",
+      targetDate: "期望实现时间",
+      feelings: "核心情绪振动 (Feelings)",
+      addFeelingPlaceholder: "+ 添加情绪标签 (回车)",
+      modalTitle: "添加新的愿景意象",
+      modalPresetPrompt: "从高维预设库快速选择",
+      cardTitleLabel: "愿景标题",
+      cardTitlePlaceholder: "例如：海景阳光静奢寓所",
+      imageUrlLabel: "图片链接 (Unsplash 或图片直链)",
+      affirmationLabel: "视觉肯定句",
+      affirmationPlaceholder: "例如：我和挚爱的人居住在阳光充盈、通透舒展的梦想居所中。",
+      saveVisionBtn: "锚定至愿景板",
+      deleteConfirm: "确定要删除此愿景卡片吗？",
+      markManifestedSuccess: "奇迹发生！愿景已标记为已显化，并归档至光荣榜！",
+    },
+
+    // AI Manifest Mentor
+    aiMentor: {
+      badge: "高维意识与潜意识频率提纯中枢",
+      title: "AI 显化导师与剧本重构师",
+      subtitle:
+        "深度融合内维尔·戈达德（感觉即秘密）、吸引力法则与量子意识理论。将你潜意识中的匮乏、担忧与渴望，瞬间提纯为具有强大显化引力的现在进行时肯定句与五感剧本。",
+      tabRefine: "意图频率提纯",
+      tabScript: "五感剧本生成",
+      tabReframe: "限制信念破除",
+
+      // Refine
+      refinePromptTitle: "意图提纯：将原始渴望转化为顶频肯定句",
+      refinePromptDesc:
+        "输入你心里最真实的原始想法（哪怕带有焦虑或不确定）。AI 导师将剔除乞求语态，重构为拥有感与笃定感的顶频肯定句。",
+      rawInputLabel: "你的原始愿望或意图",
+      rawInputPlaceholder: "例如：我想要有很多钱，不用再为房租和开销发愁，希望能尽快财务自由...",
+      refineBtn: "开始意识提纯与频率重构",
+      refiningLoading: "正在提纯潜意识频率，重构高维肯定句...",
+      refineResultsTitle: "提纯后顶频肯定句",
+      frequencyAnalysisTitle: "潜意识频率诊断与调频建议",
+      applyTo369Btn: "一键同步至 369 意图仪",
+      copyBtn: "复制肯定句",
+      copied: "已复制！",
+
+      // Scripting
+      scriptPromptTitle: "五感剧本法（未来日记）：提前体验终局喜悦",
+      scriptPromptDesc:
+        "以未来某一天的第一人称视角，撰写充满视觉、听觉、触觉细节的感恩手记，让潜意识深信‘这已经真实发生’。",
+      dreamTopicLabel: "梦想生活主题",
+      dreamTopicPlaceholder: "例如：在海边拥有一栋充满阳光的个人创作工作室，并享受充实自由的生活",
+      timeframeLabel: "未来视角时间点",
+      timeframe1Year: "一年后的今天",
+      timeframe6Months: "半年后的今天",
+      timeframe3Years: "三年后的今天",
+      generateScriptBtn: "生成沉浸式未来感恩剧本",
+      generatingScript: "正在跨越时空，调取平行宇宙的理想剧本...",
+      sensoryAnchorsTitle: "五感情绪锚点",
+      visualAnchor: "视觉画面",
+      auditoryAnchor: "环境声音",
+      tactileAnchor: "身体感觉",
+      emotionAnchor: "核心主导情绪",
+
+      // Reframe
+      reframePromptTitle: "限制信念瓦解：破除匮乏感与不配得感",
+      reframePromptDesc: "输入你在显化过程中常常冒出的消极念头或内在批评声音，由 AI 导师进行量子真相重设。",
+      limitingLabel: "阻碍显化的限制性念头",
+      limitingPlaceholder: "例如：我觉得我出身普通、资源不够，根本不配拥有年入百万的丰盛生活...",
+      reframeBtn: "破除旧信念并重设宇宙真理",
+      reframeLoading: "正在解绑潜意识防御机制...",
+      empoweringTruthTitle: "力量型宇宙真理替代肯定句",
+      insightsTitle: "量子认知深度洞察",
+    },
+
+    // Daily Oracle
+    oracle: {
+      badge: "宇宙同步性直觉神谕系统",
+      title: "每日显化神谕卡",
+      subtitle:
+        "连接你的内在直觉与更高自我。每日抽取一张神谕卡，获取宇宙为你精选的能量指引、潜意识启示与今日显化锚点。",
+      drawTab: "今日抽卡指引",
+      deckTab: "12张完整神谕卡库",
+      drawBtn: "抽取今日显化神谕卡",
+      shuffling: "正在洗牌并与宇宙能量共振...",
+      askQuestionTitle: "神谕使者深度解卡（结合你的个人课题）",
+      askQuestionDesc: "针对你当前面临的困惑、抉择或特定显化项目，向神谕使者发起提问，获取量身定制的能量指引。",
+      questionPlaceholder: "例如：关于我正在筹备的新项目，我应该如何调频以吸引最理想的合作伙伴？",
+      askBtn: "获取神谕深度解读",
+      oracleReadingLoading: "神谕使者正在深度感应能量场...",
+      oracleInsightTitle: "核心深度解读与能量洞察",
+      actionGuidanceTitle: "今日调频微行动",
+      copyAffirmation: "复制卡片肯定句",
+      apply369: "转入 369 意图仪",
+      cardTheme: "卡片主题",
+      cardKeyword: "核心能量",
+      recommendedFreq: "推荐共振频率",
+    },
+
+    // Gratitude & Synchronicity
+    journal: {
+      badge: "能量放大器与奇迹档案室",
+      title: "奇迹感恩日志与同步性记录",
+      subtitle:
+        "感恩是‘愿望已实现’的终极情绪签名。每日记录 3 件感恩之事，捕捉生活中的天使数字（如 111, 888）与奇妙巧合，让显化磁力倍增。",
+      tabGratitude: "每日 3 件感恩",
+      tabSynchronicity: "天使数字与巧合记录",
+      tabHallOfFame: "显化奇迹光荣榜",
+
+      // Gratitude
+      todayGratitudeTitle: "今日 3 件真诚感恩之事",
+      gratitudeDesc: "写下今天让你感到温暖、被支持、被滋养的 3 件事，体会胸口升起的丰盛暖意。",
+      gratitude1: "1. 感谢今天带给你美好体验的人事物...",
+      gratitude2: "2. 感谢你身体与心灵所拥有的健康与才华...",
+      gratitude3: "3. 感谢宇宙在无形中给予你的庇护与指引...",
+      vibrationScoreLabel: "今日心轮感激与丰盛振动评分 (1-10)",
+      saveGratitudeBtn: "锁定今日感恩能量",
+      gratitudeHistoryTitle: "历史感恩沉淀",
+
+      // Synchronicity
+      syncTitle: "天使数字与宇宙同步性捕捉器",
+      syncSubtitle: "重复出现的数字（如 111, 444, 888）或不可思议的巧合，是宇宙确认你走在正确轨道上的信号。",
+      logSyncBtn: "记录新的同步性迹象",
+      angelNumberLabel: "天使数字 / 宇宙信号",
+      syncEventTitleLabel: "发生了什么奇妙巧合？",
+      syncEventPlaceholder: "例如：刚刚在思考下半年财务计划，出门就连续看到两辆车牌带 888，随后收到退税通知",
+      syncDescLabel: "详细经过与直觉感受",
+      syncDescPlaceholder: "记录当时的心理状态和身体感觉...",
+      saveSyncBtn: "保存同步性记录",
+
+      // Hall of Fame
+      hallTitle: "显化奇迹光荣榜 (Manifested Hall of Fame)",
+      hallSubtitle: "记录所有已经真实落地的显化奇迹！这是你与宇宙合谋成全一切的不可磨灭的证据。",
+      logMiracleBtn: "记录已实现的显化奇迹",
+      miracleTitleLabel: "已显化愿望名称",
+      miracleTitlePlaceholder: "例如：成功签约心仪的独立工作室并拿到首笔预付款",
+      originalDateLabel: "最初设定意图日期",
+      manifestedDateLabel: "物理世界实现日期",
+      miracleStoryLabel: "奇迹显化故事（显化过程与转折点）",
+      miracleStoryPlaceholder: "分享从最初想要、到放下执念全然信任、再到物理世界不可思议重组的全过程...",
+      gratitudeMessageLabel: "对宇宙与自己的感恩之言",
+      gratitudeMessagePlaceholder: "感谢宇宙，感谢坚信奇迹的自己！事实证明只要感觉对齐，一切都会水到渠成。",
+      saveMiracleBtn: "载入光荣榜",
+    },
+
+    // Breathing Tuner
+    breathing: {
+      badge: "心脑相干性调频 (Heart-Brain Coherence)",
+      title: "能量呼吸共振仪",
+      subtitle:
+        "呼吸是潜意识与显意识之间唯一的物理桥梁。通过特定的呼吸节律，快速抚平心智波浪，进入极易显化的 Alpha 脑电波。",
+      pattern478: "4-7-8 深度显化放松呼吸（安抚交感神经，进入催眠状态）",
+      patternBox: "4-4-4-4 宇宙四方箱式呼吸（平衡左右脑，建立意念定力）",
+      patternTheta: "5-2-5 希塔高频共振呼吸（唤醒松果体与心轮能量）",
+      inhale: "吸气 · 汲取宇宙无尽纯净光能",
+      holdIn: "屏息 · 让能量在全身细胞中沉淀凝结",
+      exhale: "呼气 · 释放所有紧绷、怀疑与匮乏",
+      holdOut: "止息 · 安住在全然的空灵与宁静中",
+      inhaleShort: "吸 气",
+      holdInShort: "屏 息",
+      exhaleShort: "呼 气",
+      holdOutShort: "止 息",
+      startBtn: "开启呼吸共振",
+      pauseBtn: "暂停冥想",
+      resetBtn: "重置",
+      cyclesCompleted: "已完成呼吸循环",
+    },
+
+    // Solfeggio Audio Player
+    audio: {
+      title: "索尔费吉欧声波调频控制台",
+      subtitle: "纯正正弦波 + 希塔双耳脑波节拍 + 自然白噪音氛围",
+      selectHz: "选择核心索尔费吉欧共振频段",
+      binauralLabel: "θ (Theta) 双耳节拍脑波诱导 (4Hz - 7Hz)",
+      ambientLabel: "叠加高维自然音景",
+      ambientNone: "关闭音景",
+      ambientCosmic: "宇宙谐波",
+      ambientRain: "温润细雨",
+      ambientOcean: "深海潮汐",
+      ambientBowl: "西藏颂钵",
+      toneVolume: "声波频率音量",
+      ambientVolume: "自然音景音量",
+      stopAll: "停止所有声音",
+      playingNow: "当前正在调频",
+    },
+
+    // Backup Modal
+    backup: {
+      modalTitle: "显化档案备份与恢复",
+      modalDesc:
+        "您的 369 意图、55×5 契约、愿景板、每日感恩与神谕卡记录均安全保存在浏览器本地。您可以随时导出 JSON 档案，或在不同设备间迁移同步。",
+      exportBtn: "导出完整显化档案 (.json)",
+      importBtn: "导入/恢复本地档案",
+      importSuccess: "数据档案恢复成功！即将刷新...",
+      importError: "数据格式错误，导入失败",
+    },
+
+    // Mobile App Specific
+    mobile: {
+      hubTitle: "探索显化圣殿与工具箱",
+      hubSubtitle: "切换显化练习、调频声波或进入 AI 导师",
+      moreTab: "更多工具",
+      home: "圣殿主页",
+      todayRoutine: "今日显化必修流",
+      routineProgress: "每日同频必修任务",
+      quickActions: "快捷操作",
+      modeDesktop: "电脑网页模式",
+      modeMobile: "手机 APP 模式",
+      modeAuto: "自动响应模式",
+      viewMode: "界面显示模式",
+      backToSanctuary: "返回圣殿主页",
+      nowPlaying: "正在调频",
+      tapToExpandAudio: "点击打开声波控制台",
+      streakBadge: "天同频",
+      toolsTitle: "全套能量工具箱",
+      quickStart: "快速开启",
+    },
+
+    // Footer
+    footer: {
+      title: "ManifestPulse · 369 意识同频显化场",
+      tagline: "基于吸引力法则、感觉即秘密（Neville Goddard）与索尔费吉欧声波共振理论",
+    },
+  },
+};
